@@ -4,11 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/AmitSt4rk/PlayVid.git"
+    "dev": "nodemon src/index.js"
   },
   "keywords": [],
   "type": "module",
@@ -16,9 +15,7 @@
     "url": "https://github.com/AmitSt4rk/PlayVid/issues"
   },
   "homepage": "https://github.com/AmitSt4rk/PlayVid#readme",
-  "dependencies": {
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
+  "devDependencies": {
     "nodemon": "^3.1.14"
   }
 }
