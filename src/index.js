@@ -12,8 +12,8 @@ connectDB()
         console.log("Error: ", err);
         throw err;
     })
-    app.listen(process.env.PORT || 5000, () => {
-        console.log(`Server is listening on PORT: ${process.env.PORT || 5000}`);
+    app.listen(process.env.PORT || 8000, () => {
+        console.log(`Server is listening on PORT: ${process.env.PORT || 8000}`);
     })
 })
 .catch((err) => {
