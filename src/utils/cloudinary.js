@@ -20,7 +20,7 @@ const uploadOnCloudinary = async (localFilePath) => {
             }
         )
 
-        console.log("File is uploaded on cloudinary here is the url: ", uploadResult.url);
+        fs.unlinkSync(localFilePath)
         return uploadResult;
 
     } catch (error) {

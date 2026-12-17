@@ -3,8 +3,8 @@ dotenv.config({
     path: './.env'
 });
 
-import connectDB from './db/index.js';
-import app from './app.js';
+const { default: connectDB } = await import('./db/index.js');
+const { default: app } = await import('./app.js');
 
 connectDB()
 .then(() => {
